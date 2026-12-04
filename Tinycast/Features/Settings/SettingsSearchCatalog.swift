@@ -149,6 +149,11 @@ enum SettingsSearchCatalog {
             .generalGeneral, "Welcome guide",
             keywords: ["onboarding", "welcome", "setup", "first run", "intro", "tour"]),
         .init(
+            .generalNetwork, "Proxy",
+            keywords: [
+                "network", "http", "https", "socks", "socks5", "internet", "tunnel", "localhost"
+            ]),
+        .init(
             .generalAppearance, "Appearance",
             keywords: ["dark", "light", "mode", "theme"]),
         .init(
